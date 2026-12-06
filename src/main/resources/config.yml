@@ -1,0 +1,21 @@
+# ======================================================================
+#  WeaponsEnderBlock - config.yml
+#  Verhindert, dass Waffen aus WeaponsUltimate in die Endertruhe gelegt werden.
+#  Nach Aenderungen: /weaponsenderblock reload
+# ======================================================================
+
+# NBT/PDC-Schluessel, in dem WeaponsUltimate die Waffen-ID speichert.
+# Jedes Item mit diesem Schluessel gilt als Waffe. Nur aendern, wenn WeaponsUltimate das aendert.
+weapon-id-key: "weaponsultimate:weapon-id"
+
+# Auch Shulkerkisten und Buendel verbieten, in denen eine Waffe steckt
+# (sonst koennte man die Waffe darin in die Endertruhe schmuggeln).
+block-containers-with-weapons: true
+
+# Wie wird dem Spieler die Sperre gezeigt?  CHAT, ACTIONBAR oder NONE
+message-type: ACTIONBAR
+
+messages:
+  blocked: "<red>Waffen koennen nicht in die Endertruhe gelegt werden."
+  reloaded: "<green>WeaponsEnderBlock neu geladen."
+  no-permission: "<red>Keine Berechtigung."

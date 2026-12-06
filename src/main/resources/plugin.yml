@@ -1,0 +1,19 @@
+name: WeaponsEnderBlock
+version: '${version}'
+main: de.weaponsenderblock.WeaponsEnderBlock
+api-version: '26.2'
+softdepend: [WeaponsUltimate]
+description: Verhindert, dass WeaponsUltimate-Waffen in die Endertruhe gelegt werden
+commands:
+  weaponsenderblock:
+    description: WeaponsEnderBlock verwalten
+    usage: /weaponsenderblock reload
+    aliases: [web]
+    permission: weaponsenderblock.admin
+permissions:
+  weaponsenderblock.admin:
+    description: Darf /weaponsenderblock reload nutzen
+    default: op
+  weaponsenderblock.bypass:
+    description: Darf Waffen in die Endertruhe legen (auch OPs haben das NICHT automatisch)
+    default: false
